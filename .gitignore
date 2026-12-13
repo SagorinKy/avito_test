@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+data/*.csv.gz
+cache/
+cache_*/
+
+actually_not_best/*
